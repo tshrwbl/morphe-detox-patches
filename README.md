@@ -1,18 +1,16 @@
-# 👋🧩 Morphe Patches template
+# Detox Patches
 
-Template repository for Morphe Patches.
+Intentional friction patches compatible with [Morphe](https://morphe.software/).
 
 ## ❓ About
 
-Patches for apps I like.
-
-<!-- TODO: Update this about section with a brief introduction/summary about this repo and what it offers. -->
+Anti-QoL patches that add deliberate friction to popular Android apps to help reduce screen time, inspired by the *Atomic Habits* framework for breaking bad habits (make it invisible, unattractive, difficult, and unsatisfying).
 
 ### How to use these patches
 
-Click the button below, or manually add this repo url to Morphe Manager: https://github.com/xyz-user/xyz-patches
+Click the button below, or manually add this repo url to Morphe Manager: https://github.com/tshrwbl/morphe-detox-patches
 
-<a href="https://morphe.software/add-source?github=xyz-user/xyz-patches">
+<a href="https://morphe.software/add-source?github=tshrwbl/morphe-detox-patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
@@ -147,4 +145,4 @@ See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation
 
 ## 📜 License
 
-UserXYZ Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+Detox Patches are licensed under the [GNU General Public License v3.0](LICENSE)

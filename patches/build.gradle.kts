@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.detox"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "Detox Patches"
+        description = "Anti-QoL patches for Morphe that add friction to break bad screen-time habits."
+        source = "https://github.com/tshrwbl/morphe-detox-patches"
+        author = "tshrwbl"
+        contact = "https://github.com/tshrwbl/morphe-detox-patches/issues"
+        website = "https://github.com/tshrwbl/morphe-detox-patches"
         license = "GPLv3"
     }
 }
